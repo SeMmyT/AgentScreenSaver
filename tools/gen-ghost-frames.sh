@@ -2,7 +2,7 @@
 # gen-ghost-frames.sh — Generate animation frame variants for ghost mascot
 set -euo pipefail
 
-API_KEY="${GEMINI_API_KEY:-AIzaSyALn7rKnPPHMtlwPcRyO8-KFgU-czQIF5s}"
+API_KEY="${GEMINI_API_KEY:?set GEMINI_API_KEY}"
 MODEL="gemini-3.1-flash-image-preview"
 URL="https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${API_KEY}"
 OUT_DIR="/home/semmy/codeprojects/CCReStatus/assets/ghost-gen"
