@@ -2,7 +2,7 @@
 # gen-ghost.sh — Generate ghost mascot images for all states via Gemini
 set -euo pipefail
 
-API_KEY="${GEMINI_API_KEY:-AIzaSyALn7rKnPPHMtlwPcRyO8-KFgU-czQIF5s}"
+API_KEY="${GEMINI_API_KEY:?set GEMINI_API_KEY}"
 MODEL="gemini-3.1-flash-image-preview"
 URL="https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent?key=${API_KEY}"
 OUT_DIR="${1:-/home/semmy/codeprojects/CCReStatus/assets/ghost-gen}"
